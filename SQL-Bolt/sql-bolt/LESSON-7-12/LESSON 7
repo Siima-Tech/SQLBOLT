@@ -1,0 +1,12 @@
+SELECT Distinct building_name
+FROM buildings
+join employees
+on buildings.building_name = employees.building;
+
+SELECT * 
+FROM buildings;
+
+SELECT Distinct building_name, role
+FROM buildings
+left join employees
+  on buildings.building_name = employees.building;
